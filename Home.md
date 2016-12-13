@@ -1,4 +1,4 @@
-## Welcome to the weeklyblog wiki!
+### Welcome to the weeklyblog wiki!
 
 #### 项目成员
 - 写代码的猴子 [@Jaeger](https://github.com/laobie)
