@@ -25,7 +25,7 @@
 - 分支说明
   - master: 主分支
   - phaseX: 每期进行中分支，X 为当期期数，每期结束后合并到 master 分支，合并完成后删除
-  - member_id/phaseX: 成员分支，从主仓库 fork 后，每期开始从 phaseX 分支中，切出自己相应的成员分支并进行操作，最后提交 pr 到主仓库 phaseX 分支
+  - member_id/phaseX: 成员分支，从主仓库 fork 后，每期开始从 phaseX 分支中，切出自己相应的成员分支并进行操作，最后提交 pr 到源仓库 phaseX 分支
 
 - 标签说明
 
