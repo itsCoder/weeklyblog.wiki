@@ -1,4 +1,4 @@
-[首页](https://github.com/itsCoder/weeklyblog/wiki/WeeklyBlog)
+[首页](https://github.com/itsCoder/weeklyblog/wiki/Home)
 
 [加入项目](https://github.com/itsCoder/weeklyblog/wiki/%E5%8A%A0%E5%85%A5%E9%A1%B9%E7%9B%AE)
 
