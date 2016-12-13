@@ -20,7 +20,7 @@
 
 - 加入规范：
 
-  移步至：itsCoder weeklyBlog wiki [加入项目](https://github.com/itsCoder/weeklyblog/wiki/加入项目)
+  移步至：[加入项目](https://github.com/itsCoder/weeklyblog/wiki/加入项目)
 
 - 分支说明
   - master: 主分支
