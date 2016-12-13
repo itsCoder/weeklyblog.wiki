@@ -1,34 +1,17 @@
-### Welcome to the weeklyblog wiki!
+欢迎来到 itsCoder 的 WeeklyBlog 项目。
 
-#### 项目成员
-- 写代码的猴子 [@Jaeger](https://github.com/laobie)
+本项目旨在督促成员利用业余时间继续学习，以写博客的方式或者开源项目作为产出。在提升自己的同时，将技术知识分享到开源社区。
 
-- Hymanme [@hymane](https://github.com/hymanme)
+### 开展方式
+- 时间：每三周为一周期
+- 目标：每期每个成员至少有一篇博文或者开源项目产出
+- 审阅：每期结束之前，产出由项目内成员轮转审阅，参照产出标准，给出审阅意见，可以加入评分机制
+- 发布：产出由成员各自发布到自己的博客或者其他平台，每期优秀的产出放在 [ itsCoder 主页](http://www.itscoder.com) 发布
 
-- Brucezz [@Brucezz](https://github.com/brucezz)
-
-- Melodyxxx [@Melodyxxx](https://github.com/melodyxxx)
-
-- allenwu [@allenwu](https://github.com/wuchangfeng)
-
-- 黑丫山上小旋风 [@ExtremeJoe](https://github.com/JoeSteven)
-
-- 谢三弟 [@IMXIE](https://github.com/xcc3641)
-
-- 用语 [@yongyu](https://github.com/yongyu0102)
-
-- 写代码的香港记者 [@Manjusaka](https://github.com/Zheaoli)
-
-- Melo [@Melo](https://github.com/itsMelo)
-
-- shadow [@shaDowZwy](https://github.com/shaDowZwy)
-
-- Win-Man [@Win-Man](https://github.com/Win-Man)
-
-- JangGwa [@JangGwa](https://github.com/JangGwa)
-
-- showzeng [@showzeng](https://github.com/showzeng)
-
-- Ahmed Zetao Yang [@zetaoyang](https://github.com/zetaoyang)
-
-- JasonThink [@JasonThink](https://github.com/jasonim)
+### 产出标准
+- 形式不限，文章、开源项目均可
+- 领域不限，Android、iOS、Python 等均可
+- 内容等级不限，入门或者深入的都可以，根据成员自身情况自己决定
+- 错别字、语句错误尽可能避免
+- 文章排版参考 [文案风格指南](https://open.leancloud.cn/copywriting-style-guide.html)
+- 最终的标准：认真对待
